@@ -1,5 +1,7 @@
 # DSA Mentor
 
+> Your personal AI-powered mentor for mastering Data Structures and Algorithms.
+
 [![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Adwaith-R-Nair/DSA-Mentor)
 
 DSA Mentor is an AI-powered web application designed to act as a specialized instructor for Data Structures and Algorithms (DSA). Leveraging the Google Gemini API, this tool provides clear, simple explanations and code examples for DSA-related queries.
